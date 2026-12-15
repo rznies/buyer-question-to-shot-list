@@ -1,24 +1,25 @@
 # Buyer Question to Shot List
 
-Turn repeated buyer questions into specific shots for a product video.
+**Can an AeroPress Go pack inside a different insulated mug?** Two owners asked that independently. This prototype turns their questions into one shot the crew can film.
 
-Product pages tell you what the brand sells. Public reviews and Q&As can reveal what buyers still need to see. This Afterstill project will turn that evidence into a short filming brief.
+[Open the generated shot brief](examples/aeropress-go-shot-brief.md) · [Inspect the evidence file](examples/aeropress-go.json) · [Read the reusable Firecrawl skill](skills/buyer-question-to-shot-list/SKILL.md)
 
-## Planned workflow
+## Run the proof
 
-1. Start with one product URL. Use Firecrawl to read the official product page.
-2. Use Alexandria and web search to find public reviews and Q&As for the exact product, where available. Do not combine different models or variants.
-3. Link to the buyer questions. Flag weak evidence instead of calling one comment a repeated question.
-4. Suggest one shot per supported question. List any measurements or details the crew needs to verify before filming.
+Python 3.10+. No packages, API key or network connection needed for the saved example.
 
-## Example output (illustrative)
+```sh
+python shotlist.py examples/aeropress-go.json
+python shotlist.py examples/aeropress-go.json --json
+python -m unittest -v
+```
 
-| Buyer question | Shot to film | Check before filming |
-| --- | --- | --- |
-| Can I pull the chair out without blocking the walkway? | An overhead shot showing the chair pulled back and the remaining walkway. | Measure the chair travel and walkway clearance in the actual setup. |
+## What ran live
 
-## Status
+Firecrawl Search found the two threads. Firecrawl Scrape verified the brand's included-mug packing claim. Normal scraping could not retrieve the Reddit threads, so Alexandria's ScrapeCreators Reddit provider retrieved both original posts. The evidence file keeps just the relevant public excerpts and links, not full threads or usernames.
 
-Repository initialized. The tool, reusable skill, setup guide and proof-of-work demo are not yet available.
+## What this version does
 
-The first milestone is one real product, source links for a repeated buyer question, and a short demo showing the shot made to answer it. The demo will include a sample output that can be reviewed without an API key.
+The CLI turns a **reviewed** evidence file into a Markdown or JSON brief. It checks the exact product ID, rejects duplicate threads, evidence and speakers, and withholds the shot below two independent sources. The skill documents the research and editorial pass for a new product. This prototype does not automate judgment, accept any URL in the CLI, or prove third-party fit. The shot is a filming plan, not filmed footage.
+
+For another product, run the workflow in the skill with a Firecrawl-connected agent, review its evidence and shot proposals, then run the same CLI on the new file.
