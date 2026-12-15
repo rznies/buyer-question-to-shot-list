@@ -1,0 +1,2 @@
+# Same meeting. Local time.
+Inspired by Afterstill editorial direction: warm bone #F6F1E8, near-black #090A0B, deep blue #073F9C for the product cue, ice blue #DCEAFF, secondary #535F72. Large editorial headline plus precise tabular Arial. Use a globe-inspired timezone ruler, real source cards, and one clean wireframe booking selector. Avoid generic gradient backgrounds, fake lens flares, clutter, and authentic-looking confirmation emails. Clearly label the booking diagram illustrative.

@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Same meeting, local time</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090a0b;font-family:Arial,sans-serif} #root{position:relative;width:1440px;height:900px;overflow:hidden;color:#111e31;background:#f6f1e8} .clip{position:absolute;inset:0}
+.scene-content{width:100%;height:100%;padding:65px 94px 64px;display:flex;flex-direction:column;gap:28px;position:relative;z-index:2}
+header,footer{display:flex;justify-content:space-between;align-items:center;text-transform:uppercase;letter-spacing:2.4px;font-size:16px;font-weight:700}
+header{height:50px;border-bottom:1px solid #acb4bb;padding-bottom:17px}
+footer{margin-top:auto;height:50px;border-top:1px solid #acb4bb;padding-top:15px}
+.eyebrow{text-transform:uppercase;letter-spacing:3px;color:#073f9c;font-size:17px;font-weight:800}
+h1,h2,p{margin:0} h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-4px;line-height:1.01}
+h1{font-size:111px} h2{font-size:83px} p{font-size:27px;line-height:1.35;color:#535f72}
+.opencontent{justify-content:center;display:flex;flex-direction:column;gap:18px;flex:1}
+#one .globe{position:absolute;width:990px;height:990px;left:720px;top:-86px;opacity:.85}
+.badge{display:inline-flex;align-items:center;gap:12px;font-size:15px;color:#073F9C;letter-spacing:2px;text-transform:uppercase;font-weight:800}
+.dot{width:11px;height:11px;border-radius:50%;background:#0058dc;display:inline-block}
+#two{background:#e9f0f9} .quotes{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.quote{border:1px solid #a9bed7;background:#f6f9fd;min-height:230px;padding:31px;display:flex;flex-direction:column;gap:26px}
+.quote strong{font-size:32px;line-height:1.2;letter-spacing:-.8px}.quote small{font-size:16px;color:#535f72}
+#three{background:#dae8fc}.shotgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:14px}
+.frame{border:1px solid #9cb4d5;background:#fcfdff;border-radius:15px;min-height:292px;padding:28px 32px;box-shadow:0 15px 28px #173a6920}
+.role{color:#535f72;letter-spacing:2.8px;font-weight:800;font-size:15px;display:flex;justify-content:space-between}.time{font-size:97px;letter-spacing:-8px;font-weight:750;font-variant-numeric:tabular-nums;white-space:nowrap;margin:16px 0 13px}
+.time small{font-size:28px;letter-spacing:-.8px}.slotmeta{font-size:19px;color:#535f72}.selector{display:flex;align-items:center;justify-content:space-between;border:1px solid #93b7ed;background:#e7f0ff;border-radius:9px;padding:13px;color:#073f9c;font-weight:800;font-size:19px;margin-top:15px}
+.globeTimes{position:absolute;left:870px;top:326px;z-index:3;display:grid;gap:14px;pointer-events:none}.globeTimes div{width:240px;background:#f6f9fff2;border:1px solid #adbfdb;border-radius:12px;padding:14px 20px;box-shadow:0 10px 26px #173a6922}.globeTimes b{display:block;font-size:36px;letter-spacing:-2px;color:#073f9c}.globeTimes small{text-transform:uppercase;color:#535f72;letter-spacing:2px;font-size:13px;font-weight:800}.note{font-size:19px}.line{display:flex;align-items:center;gap:14px;font-size:24px;font-weight:800;color:#073f9c}.line:before,.line:after{content:"";height:1px;background:#8eaad3;flex:1}
+#four{background:#102d53;color:#f6f1e8} #four header,#four footer{border-color:#637e9c} #four .eyebrow{color:#acd0ff} #four p{color:#dae8fc;font-size:23px}
+.summary{display:flex;gap:20px}.tag{padding:13px 18px;border:1px solid #7898bb;font-size:19px;font-weight:800;border-radius:40px}
+</style></head><body><main id="root" data-composition-id="cal-proof" data-start="0" data-duration="20" data-width="1440" data-height="900">
+<section class="clip" id="one" data-start="0" data-duration="4" data-track-index="0">
+<svg class="globe" viewBox="0 0 700 700" aria-hidden="true"><defs><clipPath id="disc"><circle cx="350" cy="350" r="289"/></clipPath></defs><circle cx="350" cy="350" r="289" fill="#e4edfc" stroke="#a0b5d5" stroke-width="2"/><g clip-path="url(#disc)" fill="none" stroke="#a6bddc" stroke-width="1.3"><ellipse cx="350" cy="350" rx="60" ry="289"/><ellipse cx="350" cy="350" rx="137" ry="289"/><ellipse cx="350" cy="350" rx="223" ry="289"/><ellipse cx="350" cy="350" rx="289" ry="80"/><ellipse cx="350" cy="350" rx="289" ry="151"/><ellipse cx="350" cy="350" rx="289" ry="220"/><path d="M70 350H630M350 60V640"/></g><path class="route" d="M135 390 Q214 258 275 401" fill="none" stroke="#0058dc" stroke-width="4" stroke-dasharray="7 9"/><circle cx="135" cy="390" r="9" fill="#0058dc"/><circle cx="275" cy="401" r="9" fill="#0058dc"/></svg><div class="globeTimes"><div><small>New Delhi</small><b>6:30 PM</b></div><div><small>Dubai</small><b>5:00 PM</b></div></div>
+<div class="scene-content"><header><span>AFTERSTILL / FIELD NOTES</span><span>02 / SOFTWARE</span></header><div class="opencontent"><div class="eyebrow">BUYER QUESTION TO SHOT LIST</div><h1>Whose time<br>is it, anyway?</h1><p>One Calendly link. Two time zones.</p></div><footer><span>FIELD TEST / CALENDLY</span><span>01 / THE QUESTION</span></footer></div></section>
+<section class="clip" id="two" data-start="4" data-duration="4.4" data-track-index="0"><div class="scene-content"><header><span>AFTERSTILL / FIELD NOTES</span><span>RESEARCH / FIRECRAWL</span></header><div class="eyebrow">WHAT PEOPLE ASKED</div><h2>Two hosts.<br>One point of friction.</h2>
+<div class="quotes"><div class="quote"><span class="badge"><i class="dot"></i> COMMUNITY / 2458</span><strong>“my timezone is shown to them and not their local time.”</strong><small>Calendly Community · host report</small></div><div class="quote"><span class="badge"><i class="dot"></i> COMMUNITY / 1396</span><strong>“The settings are supposed to jump to the prospects timezone.”</strong><small>Calendly Community · separate host report</small></div></div>
+<footer><span>OFFICIAL DOCS + TWO COMMUNITY THREADS</span><span>02 / THE EVIDENCE</span></footer></div></section>
+<section class="clip" id="three" data-start="8.4" data-duration="7.8" data-track-index="0"><div class="scene-content"><header><span>AFTERSTILL / FIELD NOTES</span><span>ILLUSTRATED BOOKING VIEW</span></header><div class="eyebrow">THE SHOT TO MAKE</div><h2>Same meeting. Local time.</h2>
+<div class="shotgrid"><div class="frame"><div class="role"><span>HOST</span><span>NEW DELHI</span></div><div class="time">6:30 <small>PM</small></div><div class="slotmeta">Demo call · availability slot</div><div class="selector"><span>India Standard Time</span><b>UTC+05:30</b></div></div>
+<div class="frame"><div class="role"><span>INVITEE</span><span>DUBAI</span></div><div class="time">5:00 <small>PM</small></div><div class="slotmeta">Demo call · same availability slot</div><div class="selector" id="dubai"><span>Gulf Standard Time</span><b>UTC+04:00 ▾</b></div></div></div>
+<div class="line">Both display 13:00 UTC</div><p class="note">By default, Calendly shows local availability. Check the time zone selector; a host can lock an event to one zone.</p><footer><span>FEATURE WALKTHROUGH / NOT A LIVE BOOKING</span><span>03 / THE PAYOFF</span></footer></div></section>
+<section class="clip" id="four" data-start="16.2" data-duration="3.8" data-track-index="0"><div class="scene-content"><header><span>AFTERSTILL / FIELD NOTES</span><span>BUILT WITH FIRECRAWL</span></header><div class="opencontent"><div class="eyebrow">THE WORKFLOW</div><h2>From buyer question<br>to a shot worth making.</h2><div class="summary"><div class="tag">01 Official product docs</div><div class="tag">02 Two user reports</div><div class="tag">03 One visual answer</div></div><p>Firecrawl Search + Scrape → reviewed evidence → shot brief → HyperFrames</p></div><footer><span>BUYER QUESTION TO SHOT LIST</span><span>AFTERSTILL / FIELD NOTES</span></footer></div></section>
+</main><script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script><script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true}); const enter=(s,t,y=24)=>tl.from(s,{opacity:0,y,duration:.62,ease:"power3.out",stagger:.09},t);
+enter("#one .eyebrow,#one h1,#one p",.05);enter("#one .globeTimes div",.78,17);tl.from("#one .globe",{x:85,scale:.94,rotation:-8,duration:3.8,ease:"power2.out"},0);
+enter("#two .eyebrow,#two h2,#two .quote",4.03);
+enter("#three .eyebrow,#three h2",8.45);
+tl.from("#three .frame",{y:32,opacity:0,duration:.8,ease:"power3.out",stagger:.47},8.72);
+enter("#three .line,#three .note",10.18,12);
+tl.to("#dubai",{backgroundColor:"#c8deff",boxShadow:"0 0 0 4px #6299ef60",duration:.38,ease:"power2.out"},11.2).to("#dubai",{boxShadow:"0 0 0 0px #6299ef00",duration:.55},12.26);
+enter("#four .eyebrow,#four h2,#four .tag,#four p",16.25,19);
+tl.to({}, {duration:.1}, 19.9);
+window.__timelines["cal-proof"]=tl;
+</script></body></html>

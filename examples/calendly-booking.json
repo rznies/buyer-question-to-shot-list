@@ -1,0 +1,41 @@
+{
+  "product": {
+    "id": "calendly-booking",
+    "name": "Calendly booking page",
+    "url": "https://calendly.com/help/time-zones-overview",
+    "brief": "Calendly documents local-time availability for invitees by default. Invitees can use the booking page time-zone dropdown; the host can lock an event to one zone. The example shows the booking page, not the confirmation email."
+  },
+  "evidence": [
+    {
+      "product_id": "calendly-booking",
+      "source_id": "calendly-community:2458",
+      "speaker_key": "host-01",
+      "topic": "booking-timezone",
+      "url": "https://community.calendly.com/how-do-i-40/invitee-s-timezone-not-being-shown-2458",
+      "excerpt": "When I share my link with them, my timezone is shown to them and not their local time.",
+      "retrieved": "Firecrawl Search and Scrape · Calendly Community"
+    },
+    {
+      "product_id": "calendly-booking",
+      "source_id": "calendly-community:1396",
+      "speaker_key": "host-02",
+      "topic": "booking-timezone",
+      "url": "https://community.calendly.com/how-do-i-40/meetings-from-latin-america-in-the-wrong-timezone-1396",
+      "excerpt": "For some reason we seem to be getting all meetings from LatAm in the wrong timezone.",
+      "retrieved": "Firecrawl Search and Scrape · Calendly Community"
+    }
+  ],
+  "proposals": [
+    {
+      "topic": "booking-timezone",
+      "question": "Which local time does an invitee see on my booking page?",
+      "shot": "Show a single remote meeting slot as 6:30 p.m. in New Delhi and 5:00 p.m. in Dubai. Keep the event marker fixed while the booking page's time-zone selector changes. Hold on the invitee's selector and show where to check it.",
+      "verify": [
+        "Use the same slot and date for each time zone.",
+        "Use Asia/Kolkata and Asia/Dubai; do not lock the example event to one time zone.",
+        "Before recording real UI, verify both slot labels on a controlled booking page. Do not submit a booking."
+      ],
+      "do_not_claim": "The motion study is an illustrated walkthrough, not a live Calendly booking. The automatic display is the default, not a guarantee for locked events or calendar emails."
+    }
+  ]
+}

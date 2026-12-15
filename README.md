@@ -4,6 +4,18 @@
 
 [Open the generated shot brief](examples/aeropress-go-shot-brief.md) · [Inspect the evidence file](examples/aeropress-go.json) · [Read the reusable Firecrawl skill](skills/buyer-question-to-shot-list/SKILL.md)
 
+## Featured demo: Calendly
+
+Two Calendly hosts reported that invitees were seeing the wrong time zone. Firecrawl Search found the discussions; Scrape verified both reports and Calendly's official default behavior. The film shows the same slot in New Delhi and Dubai and highlights the selector to check.
+
+[Watch the 20-second walkthrough](demos/calendly/Afterstill-Calendly-Proof.mp4) · [Read the shot brief and sources](examples/calendly-booking-shot-brief.md) · [View the reviewed evidence](examples/calendly-booking.json) · [View HyperFrames source](demos/calendly/index.html)
+
+The booking cards illustrate the documented behavior. They are not a screen recording or a completed booking. The AeroPress example below shows the separate Alexandria fallback.
+
+```sh
+python shotlist.py examples/calendly-booking.json
+```
+
 ## Sample output
 
 ### Shot brief: AeroPress Go
